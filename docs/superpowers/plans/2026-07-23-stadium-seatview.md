@@ -1163,7 +1163,7 @@ git commit -m "feat: first-person seat view with stage, crowd, and gyro"
 - [ ] **Step 1: Convert the SketchUp model to glb**
 
 Manual, one-time (document the exact tool used in the commit message):
-1. Copy `"C:\Users\KWatamat\OneDrive - Analog Devices, Inc\Desktop\rajamangala_stadium.skp"` into the repo working area (do NOT commit the `.skp`).
+1. Copy `"rajamangala_stadium.skp"` into the repo working area (do NOT commit the `.skp`).
 2. Convert to glTF/glb. Preferred path: open in SketchUp → export `.dae` (Collada) → import into Blender → export `.glb` with Draco compression. (Alternative: a SketchUp glTF exporter extension.)
 3. In Blender before export: delete interior/detail geometry not visible from stands, decimate heavy meshes, keep the file to a few MB.
 4. Save as `public/stadium.glb`. Note its up-axis and scale (metres).

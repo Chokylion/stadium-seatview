@@ -183,4 +183,4 @@ entrance, parking gate, accessible seats).
 - Exact number of zones and rough seats/zone for the representative layout.
 - Which upcoming/real concert (if any) to seed as the demo event + ticket link.
 - Product/brand name and domain.
-- Repo location (default: `C:\Users\KWatamat\Desktop\stadium-seatview`).
+- Repo location (default: `Desktop\stadium-seatview`).
